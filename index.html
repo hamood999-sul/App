@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Wasser Abo</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#15a7c0">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="appbar">
+    <div class="brand">
+      <img src="icons/icon-192.png" alt="Logo">
+      <span>Wasser&nbsp;Abo</span>
+    </div>
+    <div id="installPrompt" class="install hidden">
+      <button id="btnInstall">Installieren</button>
+    </div>
+  </header>
+
+  <nav class="chips">
+    <button class="chip active">Wasser</button>
+    <button class="chip">Sprudel</button>
+    <button class="chip">Saft</button>
+    <button class="chip">Milch</button>
+  </nav>
+
+  <main>
+    <section id="products" class="grid"></section>
+  </main>
+
+  <footer class="bottom-bar">
+    <div class="total">
+      <div id="totalLabel">0.00 AED</div>
+      <small>Produktsumme</small>
+    </div>
+    <button id="btnFreq" class="secondary">Häufigkeit wählen</button>
+    <button id="btnProceed" class="primary">Weiter</button>
+  </footer>
+
+  <div id="modal" class="modal hidden">
+    <div class="sheet">
+      <div class="sheet-handle"></div>
+      <h2>Häufigkeit</h2>
+      <ul class="freq-list" id="freqList">
+        <!-- Options inserted by JS -->
+      </ul>
+      <button id="btnSelect" class="primary wide">Auswählen</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+</body>
+</html>
